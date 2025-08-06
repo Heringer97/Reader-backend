@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const comicSchema = mongoose.Schema({
   title: String,
   synopsis: String,
-  author: { type: mongoose.Schema.Types.ObjectId, ref: 'users' },
+  author: String,
   note: { type: mongoose.Schema.Types.ObjectId, ref: 'users' },
   avis: String,
   genre: String,
