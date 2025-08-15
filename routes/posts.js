@@ -69,9 +69,7 @@ router.put("/update-avatar/:token", (req, res) => {
         message: "Avatar mis à jour",
       });
     })
-    .catch((err) => {
-      res.json({ result: false, error: err.message });
-    });
+  
 });
 
 // Supprimer un post
