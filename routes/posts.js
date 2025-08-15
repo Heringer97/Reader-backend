@@ -85,7 +85,6 @@ router.delete("/:postId/:token", (req, res) => {
           return res.json({ result: false, error: "No post to delete" });
         res.json({ result: true });
       })
-      .catch((err) => res.json({ result: false, error: err.message }));
   });
 });
 

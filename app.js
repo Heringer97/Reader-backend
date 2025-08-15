@@ -13,8 +13,6 @@ var userLibraryRouter = require("./routes/userLibrary");
 var booksRouter = require("./routes/books");
 var reviewsRouter = require("./routes/reviews");
 var postsRouter = require("./routes/posts");
-// const fileUpload = require('express-fileupload');
-// app.use(fileUpload());
 
 var app = express();
 

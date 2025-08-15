@@ -85,7 +85,6 @@ router.delete("/:bookId/:token", (req, res) => {
         if (!deleted) return res.json({ error: "No review to delete" });
         res.json({ result: true });
       })
-      .catch((err) => res.json({ error: err.message }));
   });
 });
 

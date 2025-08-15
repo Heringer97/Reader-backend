@@ -31,10 +31,6 @@ router.post("/", (req, res) => {
         console.log("data envoyées :", savedBook);
         res.json(savedBook);
       })
-      .catch((err) => {
-        console.error("Erreur lors de l'ajout :", err.message);
-        res.status(500).json({ error: "Erreur serveur" });
-      });
   });
 });
 
@@ -46,10 +42,6 @@ router.get("/:id", (req, res) => {
       if (!book) return res.status(404).json({ error: "Livre non trouvé" });
       res.json(book);
     })
-    .catch((err) => {
-      console.error(err);
-      res.status(500).json({ error: "Erreur serveur" });
-    });
 });
 
 // route GET pour récupérer tous les livres en BDD et qui va servir pour le composant Search Screen en front

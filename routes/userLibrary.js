@@ -30,7 +30,6 @@ router.post("/", (req, res) => {
         newEntry
           .save()
           .then((savedEntry) => res.json(savedEntry))
-          .catch((err) => res.status(500).json({ error: "Erreur serveur" }));
       }
     );
   });
@@ -105,7 +104,6 @@ router.delete("/:token/:bookId/:category", (req, res) => {
       return UserLibrary.find({ user: currentUser._id, category })
         .populate("book")
         .then((updatedList) => {
-          // on renvoie la liste mise à jour (même forme que votre GET)
           res.json({ result: true, library: updatedList });
         });
     });

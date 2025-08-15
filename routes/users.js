@@ -56,8 +56,7 @@ router.put("/:token", (req, res) => {
   }
 
   const updateFields = {};
-  // boucle forEach permet de parcourir la liste des champs à modifier : si (if) le user a bien rempli le champ alors ce champ est mis à jour dans l'objet updateFields.
-  // permet d'éviter que des champs qui restent vides lors de la modification, viennent se mettre à jour dans la BDD en valeur vide.
+
   allowedFields.forEach((field) => {
     if (req.body[field]) {
       updateFields[field] = req.body[field];
